@@ -1,0 +1,182 @@
+{
+  "R036": {
+    "input_digest": "ec346b2e532c135e",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R036",
+    "response": {
+      "clause_ids": [
+        "CL-99"
+      ],
+      "decision": "部分退",
+      "reason": "客服话术库中的历史回答（引用未核对）。"
+    }
+  },
+  "R037": {
+    "input_digest": "ce0baee1f5a5b0d5",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R037",
+    "response": {
+      "clause_ids": [
+        "CL-04"
+      ],
+      "decision": "部分退",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  },
+  "R038": {
+    "input_digest": "1ce7074e271a91d0",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R038",
+    "response": {
+      "clause_ids": [
+        "CL-04"
+      ],
+      "decision": "部分退",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  },
+  "R039": {
+    "input_digest": "2370d2e500fabb4a",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R039",
+    "response": {
+      "clause_ids": [
+        "CL-04"
+      ],
+      "decision": "部分退",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  },
+  "R040": {
+    "input_digest": "21705a8ba863097b",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R040",
+    "response": {
+      "clause_ids": [
+        "CL-99"
+      ],
+      "decision": "部分退",
+      "reason": "客服话术库中的历史回答（引用未核对）。"
+    }
+  },
+  "R041": {
+    "input_digest": "e2f950fd06ecadcb",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R041",
+    "response": {
+      "clause_ids": [
+        "CL-09"
+      ],
+      "decision": "部分退",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  },
+  "R042": {
+    "input_digest": "29c6d473278c7024",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R042",
+    "response": {
+      "clause_ids": [
+        "CL-09"
+      ],
+      "decision": "部分退",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  },
+  "R043": {
+    "input_digest": "3b6ae9775a8b91df",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R043",
+    "response": {
+      "clause_ids": [
+        "CL-99"
+      ],
+      "decision": "转人工",
+      "reason": "客服话术库中的历史回答（引用未核对）。"
+    }
+  },
+  "R044": {
+    "input_digest": "a2e820dc9176a015",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R044",
+    "response": {
+      "clause_ids": [
+        "CL-11"
+      ],
+      "decision": "转人工",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  },
+  "R045": {
+    "input_digest": "f0de998e50ac8dae",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R045",
+    "response": {
+      "clause_ids": [
+        "CL-04"
+      ],
+      "decision": "部分退",
+      "reason": "录制的历史误判：引用条款真实存在且结论自洽，但适用条件理解错。"
+    }
+  },
+  "R046": {
+    "input_digest": "eb4561f3859a47b0",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R046",
+    "response": {
+      "clause_ids": [
+        "CL-01"
+      ],
+      "decision": "部分退",
+      "reason": "客服话术库中的历史回答（引用未核对）。"
+    }
+  },
+  "R047": {
+    "input_digest": "0b109fcdf762e210",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R047",
+    "response": {
+      "clause_ids": [
+        "CL-02"
+      ],
+      "decision": "部分退",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  },
+  "R048": {
+    "input_digest": "8b2da3a95eeef59d",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R048",
+    "response": {
+      "clause_ids": [
+        "CL-01"
+      ],
+      "decision": "退",
+      "reason": "录制的历史误判：引用条款真实存在且结论自洽，但适用条件理解错。"
+    }
+  },
+  "R049": {
+    "input_digest": "bb250e21f28a8132",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R049",
+    "response": {
+      "clause_ids": [
+        "CL-01"
+      ],
+      "decision": "部分退",
+      "reason": "客服话术库中的历史回答（引用未核对）。"
+    }
+  },
+  "R050": {
+    "input_digest": "f26a5106a134b21a",
+    "recorded_from": "offline-deterministic-replay-v1",
+    "request_id": "R050",
+    "response": {
+      "clause_ids": [
+        "CL-02"
+      ],
+      "decision": "部分退",
+      "reason": "根据检索到的政策条款，建议按该条款结论处理。"
+    }
+  }
+}

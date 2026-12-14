@@ -1,0 +1,123 @@
+{
+  "policy_version": "v1.0",
+  "n_samples": 50,
+  "labels": [
+    "退",
+    "部分退",
+    "不退",
+    "转人工"
+  ],
+  "confusion_matrix": {
+    "rows": "gold",
+    "cols": "predicted",
+    "matrix": [
+      [
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ]
+    ]
+  },
+  "per_class": {
+    "退": {
+      "precision": 0.9167,
+      "recall": 1.0,
+      "support": 11,
+      "predicted": 12
+    },
+    "部分退": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "support": 10,
+      "predicted": 10
+    },
+    "不退": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 14,
+      "predicted": 14
+    },
+    "转人工": {
+      "precision": 1.0,
+      "recall": 0.9333,
+      "support": 15,
+      "predicted": 14
+    }
+  },
+  "accuracy": 0.96,
+  "correct": 48,
+  "citation_valid_rate_final": 1.0,
+  "stub_raw_citation_valid_rate": 0.6667,
+  "hallucination_intercepts": 5,
+  "human_rate": 0.28,
+  "degradation_rate": 0.1,
+  "latency_avg_ms": 619.1,
+  "latency_p95_ms": 2296,
+  "latency_max_ms": 2396,
+  "budget_ms": 3000,
+  "budget_violations": 0,
+  "rule_filter_hits": 35,
+  "rule_filter_hit_rate": 0.7,
+  "conflict_hits": 8,
+  "model_calls": 15,
+  "model_call_rate": 0.3,
+  "degradations": 5,
+  "conflict_samples": 8,
+  "conflict_human_accuracy": 1.0,
+  "conflict_correct": 8,
+  "tool_names": [
+    "lookup_order",
+    "lookup_logistics",
+    "compute_refund_amount_cents"
+  ],
+  "tool_count": 3,
+  "audit_records_written": 55,
+  "audit_rejected_records": 5,
+  "version_demo": {
+    "changed": true,
+    "results": [
+      {
+        "version": "v1.0",
+        "decision": "退",
+        "clause_ids": [
+          "CL-10"
+        ],
+        "refund_amount_cents": 186831,
+        "cl10_conclusion": "退",
+        "cl10_ratio_bp": 10000
+      },
+      {
+        "version": "v1.1",
+        "decision": "部分退",
+        "clause_ids": [
+          "CL-10"
+        ],
+        "refund_amount_cents": 168147,
+        "cl10_conclusion": "部分退",
+        "cl10_ratio_bp": 9000
+      }
+    ],
+    "order_id": "DEMO-VIP-01"
+  },
+  "cassette_entries": 15,
+  "seed": 20261214
+}
